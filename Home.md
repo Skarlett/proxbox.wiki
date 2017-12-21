@@ -6,7 +6,7 @@ PX is a tool used to scrape, collect, and check proxies on a regular basis. Its 
 
 ### Warnings
 1. PX is still poorly tested - Please give feedback.
-2. PX uses sockets tied to localhost interface to communicate threw commandline applications
+2. PX uses sockets tied to localhost interface to communicate through commandline applications
 
 ### Features
 1. PX is made to be modified. Structure has been implemented to dynamically load "Modules" (as of 1.1.0 no reload exists)
