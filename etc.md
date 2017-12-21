@@ -9,7 +9,10 @@
 Under `etc/providers` you will find your providers file. This file contains URLs, a second count (renewal), and a flag for use. You may modify this file directly.
 
 #### Logic in JSON URLs
-So you might notice our URLs look a little weird. (`https://link.com/socks5/{%d-%Y-%m}/{range(1,5)}`)
+So you might notice our URLs look a little weird.
+
+`https://link.com/socks5/{%d-%Y-%m}/{range(1,5)}`
+
 This is because logic is being ran through them for shorthand cuts and dynamic programming. Mods for this can be found at `src/factory_mods`
 
 + Precentage Replacement is based off `time.strftime`
