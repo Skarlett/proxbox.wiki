@@ -8,6 +8,18 @@
 ### Provider JSON files.
 Under `etc/providers` you will find your providers file. This file contains URLs, a second count (renewal), and a flag for use. You may modify this file directly.
 
+
+`renewal (int)` which is how often the proxy source should be scraped, **counted in seconds.**
+
+`use (bool)` Which specifies if this proxy srouce should be used
+
+`type (socks5|http|nonspecific)` This contains the protocol, if a source specifically gives a certain protocol, this should be specified. In unpredictable enviorments, `nonspecific` should be used instead of a protocol.
+
+`driver (requests|cfscrape|phantomjs)` This contains which driver you'd like to use collect the proxies. PhantomJS & CFScrape is untested.
+
+In the url list field under `types`, there is logic the can be applied to quickly generate predictable url strings.
+The current implied syntax is currently as following.
+
 #### Logic in JSON URLs
 So you might notice our URLs look a little weird.
 
