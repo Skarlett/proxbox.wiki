@@ -1,4 +1,4 @@
-## etc/
+## Providers
  This folder contains a bunch of crap it needs, and stuff you can play with.
  Files Generated:
 
