@@ -2,8 +2,8 @@
  This folder contains a bunch of crap it needs, and stuff you can play with.
  Files Generated:
 
-     + proxies.sqlite3 - Stores proxies + proxies info in proxy_list and stores time scraped from providers in renewal 
-     + last_backup - stores epoch of last backup if any
+  + proxies.sqlite3 - Stores proxies + proxies info in proxy_list and stores time scraped from providers in renewal 
+  + last_backup - stores epoch of last backup if any
 
 ### Provider JSON files.
 Under `etc/providers` you will find your providers file. This file contains URLs, a second count (renewal), and a flag for use. You may modify this file directly.
